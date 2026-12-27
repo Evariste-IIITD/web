@@ -54,9 +54,14 @@
       align-items: center;
       justify-content: center;
       img {
-        height: 15rem;
-        border-radius: 50%;
-
+        object-fit: cover;
+        padding: 1%;
+        width: 20rem;
+        height: 20rem;
+        border: 3px solid #767676;
+        border-radius: 5%;
+        
+        
         @media only screen and (max-width: 768px) {
           margin-top: 2rem;
           height: 10rem;

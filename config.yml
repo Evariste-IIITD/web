@@ -1,5 +1,5 @@
 baseURL: https://example.com/
-title: ÉvaristeIIITDihh
+title: Évariste
 theme: spoon
 defaultContentLanguage: en
 enableRobotsTXT: true
@@ -16,11 +16,11 @@ markup:
       unsafe: true
 
 params:
-  description: Website for ÉvaristeIIITDihh
+  description: Welcome to Évariste's 
   brand: Hom(É)
   avatarURL: galois.svg
   favicon: sqrt.svg
-  author: ÉvaristeIIITDihh
+  author: Évariste
   authorDescription: Your short introduction
   info: Notes about technology and life
   darkModeTheme: data-dark-mode # or icy-dark-mode
@@ -74,7 +74,8 @@ params:
 
 languages:
   en:
-    label: English
+    params:
+      label: English
     menu:
       main:
         - name: blog

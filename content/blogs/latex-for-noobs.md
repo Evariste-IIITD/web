@@ -8,9 +8,7 @@ featured: true
 tags: ["latex", "4noobs"]
 ---
 It is a *markup* language, like HTML.
-We define how and where text should appear and `$\LaTeX$` does the rest.
-
-Every academic/research paper you see is written in `$\LaTeX$`, if it's not, you should stay away from it. It's used to create good looking documents with minimal effort.
+We define how and where text should appear and `$\LaTeX$` does the rest. Every academic/research paper you see is written in `$\LaTeX$`, if it's not, you should stay away from it. It's used to create good looking documents with minimal effort.
 
 <!--more-->
 # Intro to $\LaTeX$

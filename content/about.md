@@ -13,6 +13,6 @@ $x^2 +y^2 = z^2$
 **Display**
 
 $$
-ax^2 + bx + c = 0 \break
+ax^2 + bx + c = 0 \\\
 x = \frac{-b \pm \sqrt{b^2 - 4ax}}{2a}
 $$
