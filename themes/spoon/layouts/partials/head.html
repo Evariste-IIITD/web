@@ -23,7 +23,9 @@
     {{ if .Params.math }}{{ partial "math.html" . }}{{ end }}
     {{ if or .Params.mermaid (and .Content (findRE "language-mermaid" .Content 1)) }}{{ partial "mermaid.html" . }}{{ end }}
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 
     {{ $cssOpts := dict "targetPath" "css/main.css" "transpiler" "dartsass" }}
     {{ $styles := resources.Get "/scss/app.scss" | css.Sass $cssOpts | minify | fingerprint }}
